@@ -178,3 +178,19 @@ python3 md_to_pdf.py \
 ## License
 
 MIT © [hunter00zb](https://github.com/hunter00zb)
+
+---
+
+## 作者
+
+**Hunter.Zong**
+
+- GitHub: [@hunter00zb](https://github.com/hunter00zb)
+
+---
+
+<div align="center">
+
+⭐ 如果这个项目对你有帮助，请 star 支持一下！
+
+</div>
