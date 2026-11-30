@@ -155,7 +155,7 @@ python3 md_to_pdf.py \
 
 ---
 
-## Changelog
+## 版本迭代说明 / Changelog
 
 ### v1.2.1 (2026-06-04)
 
